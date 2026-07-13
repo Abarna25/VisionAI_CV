@@ -1,0 +1,29 @@
+# Node packages
+node_modules/
+
+# Python Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Build assets
+dist/
+build/
+
+# Local database and configuration secrets
+.env
+backend/.env
+*.db
+*.sqlite3
+
+# Uploaded content and preprocessed visual outputs
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/cv/processed_*
+**/__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.idea/
+.vscode/
